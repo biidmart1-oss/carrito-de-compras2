@@ -1,0 +1,191 @@
+[
+  {
+    "name": "Valenciana personal",
+    "price": 13000,
+    "image": "Valenciana_01",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Media Valenciana",
+    "price": 22000,
+    "image": "Valenciana_01",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+
+  },
+  {
+    "name": "Valenciana Entera",
+    "price": 32000,
+    "image": "Valenciana_01",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Especial Personal",
+    "price": 16000,
+    "image": "Especial_01",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+
+  },
+  {
+    "name": "1/2 Especial",
+    "price": 26000,
+    "image": "Especial_01",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+
+  },
+  {
+    "name": "Especial Entera",
+    "price": 40000,
+    "image": "Especial_01",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Con solo camarón Personal",
+    "price": 25000,
+    "image": "camarón1",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Con solo camarón Medio ",
+    "price": 43000,
+    "image": "camarón1",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Con solo camarón Entero ",
+    "price": 58000,
+    "image": "camarón1",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Cubano Medio",
+    "price": 30000,
+    "image": "Cubano_1",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Cubano Entero",
+    "price": 46000,
+    "image": "Cubano_1",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Chino costeño Medio",
+    "price": 27000,
+    "image": "Chino_1",
+    "category": "Arroces",
+        "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+
+  },
+  {
+    "name": "Chino costeño Entero",
+    "price": 41000,
+    "image": "Chino_1",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+
+  },
+  {
+    "name": "Con solo pollo Medio",
+    "price": 26000,
+    "image": "pollo_1",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Con solo pollo Entero",
+    "price": 40000,
+    "image": "pollo_1",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Pollo y camarón Medio",
+    "price": 38000,
+    "image": "camarón2",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Pollo y camarón Entero",
+    "price": 48000,
+    "image": "camarón2",
+    "category": "Arroces",
+    "description": "Arroz moreno con jamón, cebollín y raíces, acompañado de una presa de pollo"
+  },
+  {
+    "name": "Pollo Broaster 1 presa",
+    "price": 7000,
+    "image": "Broaster",
+    "category": "Pollo Broaster",
+    "description": "Pollo broaster crocante por fuera y jugoso por dentro, acompañado de papas fritas."
+
+  },
+  {
+    "name": "Pollo Broaster 1 presa pechuga",
+    "price": 8000,
+    "image": "Broaster",
+    "category": "Pollo Broaster",
+    "description": "Pollo broaster crocante por fuera y jugoso por dentro, acompañado de papas fritas."
+  },
+  {
+    "name": "1/4 Pollo Broaster",
+    "price": 12000,
+    "image": "Broaster",
+    "category": "Pollo Broaster",
+    "description": "Pollo broaster crocante por fuera y jugoso por dentro, acompañado de papas fritas."
+  },
+  {
+    "name": "1/2 Pollo Broaster",
+    "price": 20000,
+    "image": "Broaster",
+    "category": "Pollo Broaster",
+    "description": "Pollo broaster crocante por fuera y jugoso por dentro, acompañado de papas fritas."
+  },
+  {
+    "name": "Broaster 1 pollo",
+    "price": 38000,
+    "image": "Broaster",
+    "category": "Pollo Broaster",
+    "description": "Pollo broaster crocante por fuera y jugoso por dentro, acompañado de papas fritas."
+
+  },
+  {
+    "name": "5 Alitas ",
+    "price": 12000,
+    "image": "Alitas1",
+    "category": "Alitas",
+   "description": " - Acompañadas de papitas fritas - PUEDEN SER: Agridulces, Picantes, Broaster, Salsa miel, Miel mostaza, BBQ"
+  },
+  {
+    "name": " 10 Alitas",
+    "price": 22000,
+    "image": "Alitas1",
+    "category": "Alitas",
+    "description": " - Acompañadas de papitas fritas - PUEDEN SER: Agridulces, Picantes, Broaster, Salsa miel, Miel mostaza, BBQ"
+  },
+  {
+    "name": "15  Alitas",
+    "price": 32000,
+    "image": "Alitas1",
+    "category": "Alitas",
+    "description": " - Acompañadas de papitas fritas - PUEDEN SER: Agridulces, Picantes, Broaster, Salsa miel, Miel mostaza, BBQ"
+  },
+  {
+    "name": "20  Alitas",
+    "price": 44000,
+    "image": "Alitas1",
+    "category": "Alitas",
+    "description": " - Acompañadas de papitas fritas - PUEDEN SER: Agridulces, Picantes, Broaster, Salsa miel, Miel mostaza, BBQ"
+  }
+]
